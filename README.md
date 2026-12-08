@@ -69,7 +69,7 @@ Standardwerte und persönliche Werte werden getrennt gespeichert. Die App zeigt 
 
 ## Build
 
-Voraussetzungen: JDK 17, Android SDK 35 und Gradle 8.9.
+Voraussetzungen: JDK 17, Android SDK 35, Android SDK Build Tools 36.0.0 und Gradle 9.6.0.
 
 ```bash
 gradle assembleDebug
